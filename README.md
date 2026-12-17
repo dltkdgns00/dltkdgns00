@@ -13,11 +13,11 @@
 
 #### I'm SangHoon Lee
 
--   🏢 **Founder & CTO** @ [SolidLab](https://github.com/SolidLab-dev)
--   ⚙️ **Systems Engineer** @ Daewon CTS
--   👾 I'm an `Adaptive Multi-platform Developer` & `Systems Engineer`
--   🔭 Currently focusing on **AI-driven applications**, **On-device AI**, and **Infrastructure Automation**.
--   🌱 Various projects are underway to solve everyday and social problems.
+-   🏢 **Founder & CTO** @ [SolidLab](https://github.com/SolidLab-dev) ([solidlab.dev](https://solidlab.dev))
+-   ⚙️ **Systems Engineer** @ Daewon CTS
+-   👾 I'm an `Adaptive Multi-platform Developer` & `Systems Engineer`
+-   🔭 Currently focusing on **AI-driven applications**, **System Automation**, and **Homelab Infrastructure**.
+-   🌱 Building solid, practical software to eliminate friction in everyday life and engineering workflows.
 
 ## 💻 Tech Stacks
 
@@ -94,20 +94,28 @@
 
 ## 🚀 Projects & Experiences
 
-- **CTO System Deployment Automation** (Jun 2026 - Oct 2026)
-  - 대원씨티에스 CTO 공정에서 5,468대 PC의 DISM 이미지 배포 및 세팅 자동화 스크립트 구현·운영
-- **끼니피그 (KkiniPig)** (Sep 2026)
-  - Gemini 3.5 Flash API를 활용한 AI 맞춤형 식단 계획 Flutter 웹 애플리케이션 (Wanted AI Championship 2026 출품작)
-- **Multi-node Home Network & Infra** (Aug 2026)
-  - WireGuard VPN, Cloudflare Tunnels, Flask 기반 WOL(Wake-on-LAN) 유틸리티를 활용한 서버 인프라 구축
-- **내 모임 지각비 관리 (fine-manager)** (Jul 2026)
-  - Next.js와 Supabase를 활용하여 개발한 Toss 미니앱 스터디/모임 지각비 관리 서비스
-- **Ark** (Mar 2026 - Aug 2026)
-  - Local Gemma 모델(flutter_gemma)과 로컬 DB를 연동한 온디바이스(On-device) AI 애플리케이션 개발
-- **BOJ-extension PRO** (Mar 2026 - Apr 2026)
-  - 사용자 2,200명 이상을 확보한 백준(BOJ)용 VS Code 확장 프로그램 개발 및 AI 코드 리뷰 기능 탑재
-- **결혼예산의 정석** (Aug 2024 - Dec 2025)
-  - Flutter, SQLite 등을 활용한 웨딩 예산 관리 멀티플랫폼 애플리케이션 런칭 및 운영
+- **Ark — AI Personal CFO** (`Mar 2026 - Present`)
+  - Drift 복식부기 원장 엔진 위에 Cloudflare Workers Zero-Retention 멀티모달 AI 프록시(`Gemini`)와 오프라인 폴백 파서를 결합한 AI 개인 CFO 가계부 앱 (`Flutter`, `Adapty`, `dev.solidlab.ark`)
+- **소찬 (Sochan)** (`Dec 2026 - Present`)
+  - `KkiniPig` 프로토타입을 리부트한 1인 가구 맞춤형 AI 식단·식사 가계부 모바일 앱 (`Flutter`, `Riverpod`, `Firebase`, `Gemini API`, `Adapty`, `dev.solidlab.sochan`)
+- **BB Moonlight ([`moonlight-ios`](https://github.com/dltkdgns00/moonlight-ios))** (`Dec 2026`)
+  - Backbone Pro 및 물리 컨트롤러에 최적화된 iOS 가로 콘솔 스트리밍 런처 (`moonlight-ios` 포크 · 인스트림 퀵 메뉴 · WOL · 자동 잠금 해제 매크로)
+- **[`sl-desk`](https://github.com/dltkdgns00/sl-desk) & Homelab Infrastructure** (`Aug 2026 - Dec 2026`)
+  - Galaxy S22 가로 거치 전용 데스크 컨트롤러 PWA (`FastAPI`, `React`, `CalDAV`, `agy usage` 연동) 및 WireGuard VPN · Cloudflare Tunnels · WOL 서버 통합 홈랩 인프라 구축
+- **[`homebridge-smartthings-sl`](https://github.com/dltkdgns00/homebridge-smartthings)** (`Oct 2026`)
+  - Samsung SmartThings 기기를 Apple HomeKit에 연동하는 Homebridge 플러그인 포크·개선 및 npm 배포 (`v1.6.1`, 한국형 가전·TV 입력·가스밸브 안전 로직 지원)
+- **KartDraft (카트드래프트)** (`Oct 2026 - Present`)
+  - Gemini 기반 스크린샷 OCR과 다자간 페어와이즈/팀전 ELO 레이팅 알고리즘을 결합한 카트라이더 클럽 내전 분석 SaaS ([`kartdraft.com`](https://kartdraft.com), `Next.js`, `Hono`, `PostgreSQL`)
+- **CTO System Deployment Automation (`SL-WinPE`)** (`Feb 2026 - Present`)
+  - 대원씨티에스 CTO 공정에서 5,468대 이상 PC의 DISM/FFU 이미지 배포를 자동화하고, 불변 Base WIM과 외부 PowerShell 모듈이 분리된 `SL-WinPE` 프레임워크(`v1.1.1`) 구축·운영
+- **끼니피그 (KkiniPig)** (`Sep 2026`)
+  - Gemini 3.5 Flash API를 활용한 AI 맞춤형 식단 계획 Flutter 웹 애플리케이션 *(Wanted AI Championship 2026 출품작 · 이후 `소찬`으로 리부트)*
+- **내 모임 지각비 관리 (`fine-manager`)** (`Jul 2026`)
+  - Next.js와 Supabase(Apps in Toss)를 활용한 스터디/모임 지각비 관리 서비스
+- **[`BOJ-extension`](https://github.com/SolidLab-dev/BOJ-extension)** (`Mar 2026 - Apr 2026`)
+  - 누적 2,200+ 설치를 확보한 백준(BOJ)용 VS Code 확장 프로그램 개발 및 AI 코드 리뷰 기능 탑재
+- **결혼예산의 정석 (`WedLog`)** (`Aug 2024 - Dec 2025`)
+  - Flutter, SQLite 등을 활용한 웨딩 예산 관리 멀티플랫폼 상용 앱 런칭 및 운영 (`MAU 15,000+`)
 
 ---
 
